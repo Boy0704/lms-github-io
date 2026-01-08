@@ -1,7 +1,8 @@
 site_name: Tech Playbook
 site_description: Kumpulan playbook lengkap untuk pengembangan Golang dan Java
 site_author: Boy Kurniawan
-site_url: https://boykurniawan.github.io
+site_url: https://boy0704.github.io/lms-github-io/
+use_directory_urls: true
 language: id
 
 theme:
